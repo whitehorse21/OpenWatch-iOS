@@ -8,3 +8,5 @@ xcuserdata
 DerivedData
 *.orig
 OWAPIKeys.h
+config.bat
+node_modules
